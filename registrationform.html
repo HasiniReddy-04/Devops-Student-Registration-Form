@@ -104,6 +104,9 @@
         <label for="rollno">Roll Number</label>
         <input type="text" id="rollno" required>
 
+    <label for="alternatePhNo">Alternate Phone Number</label>
+    <input type="tel" id="alternatePhNo" name="alternatePhNo" pattern="\d{10}">
+
         <button type="submit" id="registerBtn">Register</button>
         <button type="reset" id="clearBtn">Clear</button>
 
@@ -114,11 +117,6 @@
     </div>
 
 </div>
-<div class="input-box">
-    <label for="alternatePhNo">Alternate Phone Number</label>
-    <input type="tel" id="alternatePhNo" name="alternatePhNo" pattern="\d{10}">
-</div>
-
 <script>
     // Register button
     document.getElementById("registrationForm").addEventListener("submit", function(event) {
